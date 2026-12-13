@@ -47,7 +47,7 @@ Upptime runs entirely on GitHub; there is no server.
 - **History is commits.** Response times and status are committed to `history/`. The `api/` and `graphs/` folders hold the badges and charts, regenerated daily.
 - **The status page** is a static site that the **Static Site CI** workflow builds and publishes to the `gh-pages` branch, served by GitHub Pages at `status.source.coop`.
 
-This is the outside uptime check (M4) in [data.source.coop ADR-015](https://github.com/source-cooperative/data.source.coop/blob/main/adrs/015-observability.md). Cloudflare's own alerts cover failures inside the data proxy; this repository covers the case where Cloudflare itself, or everything, is unreachable.
+This is the outside uptime check (M4) in [ADR-015](https://github.com/source-cooperative/architecture/blob/main/adrs/015-observability.md). Cloudflare's own alerts cover failures inside the data proxy; this repository covers the case where Cloudflare itself, or everything, is unreachable.
 
 ## Changing what we check
 
